@@ -4,4 +4,4 @@ service:
   description: "Reference implementation demonstrating all scorecards best practices for achieving Platinum rank"
   links:
     - name: "Documentation"
-      url: "https://github.com/feddericovonwernich/test-repo-perfect#readme"
+      url: "https://github.com/fvw-scorecards/test-repo-perfect#readme"
