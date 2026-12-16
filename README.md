@@ -1,7 +1,7 @@
 # Test Repo Perfect
 
-![Score](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/feddericovonwernich/scorecards/main/catalog/badges/feddericovonwernich/test-repo-perfect/score.json)
-![Rank](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/feddericovonwernich/scorecards/main/catalog/badges/feddericovonwernich/test-repo-perfect/rank.json)
+![Score](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/fvw-scorecards/scorecards/main/catalog/badges/fvw-scorecards/test-repo-perfect/score.json)
+![Rank](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/fvw-scorecards/scorecards/main/catalog/badges/fvw-scorecards/test-repo-perfect/rank.json)
 
 This is a comprehensive test repository designed to achieve a Platinum rank (90-100%) in the scorecards quality measurement system.
 
